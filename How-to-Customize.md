@@ -2,7 +2,7 @@ You can add your own custom rooms to the pool for generation in your games in tw
  - creating the .nbt structure file(s)
  - implementing the structure(s) into the data pack
 
-Please read this entire section before attempting to begin!
+Please read this entire page before attempting to begin!
 
 ### Prerequisite Knowledge
 
