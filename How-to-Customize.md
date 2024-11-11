@@ -39,6 +39,7 @@ Structure Name: ```rsot:rooms/<horizontal_square_dimensions>/<doorframe_position
  - horizontal_square_dimensions: always in the form of ```#x#``` with the smaller number first.  eg. ```3x4``` would represent a room 12x16 blocks thicc.  
  - doorframe_positions: list of ```<edge><possible_floors>``` separated by ```_``` underscores.  Listed in order of smallest edge number to largest edge number.
    - edge: square edge number of structure, starting from one of the structure corners and increasing clockwise from a bird's eye view.  Typically, the starting edge is after the red line of the structure bounding box because I built all these structures in one world arrayed all next to each other.  
+![count edges like this](https://github.com/CrownedComedian/Red-Sands-of-Time-Data-Pack/blob/main/Red%20Sands%20of%20Time/images/edges_example.png?raw=true)  
    - possible_floors: combination of ```b``` ```m``` ```t```.
      - ```b```: represents a doorframe that could generate on the bottom floor.   
      - ```m```: represents a doorframe that could generate on the middle floor.  
